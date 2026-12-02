@@ -3,7 +3,7 @@
 hagall:
   # Separate Application/release from legacy hagall; never adopt its resources.
   fullnameOverride: auki-relay-node
-  replicaCount: 1
+  replicaCount: 0
   resources:
     requests:
       memory: 256Mi
@@ -15,7 +15,7 @@ hagall:
     capacity: 128
     maxCircuitsPerPeer: 128
     # Sync only after DDS/DMS admission and billing verification.
-    acceptBookings: true
+    acceptBookings: false
     authConcurrency: 128
     authAttemptsPerIP: 512
     authAttemptsPerPeer: 128
